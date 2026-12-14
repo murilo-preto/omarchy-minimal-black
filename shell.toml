@@ -1,8 +1,9 @@
 # Minimal Black - glass shell surfaces.
 #
 # Generated from Omarchy's shell.toml.tpl with colors.toml resolved by hand
-# (keep in sync), then alphas lowered so the bar, menus, notifications and
-# popups are translucent. hyprland.lua adds the layer blur behind them.
+# (keep in sync), then alphas lowered so the launcher, menus, notifications,
+# popups, tooltips, polkit prompt and lock card are translucent in every
+# window mode. hyprland.lua adds the layer blur behind them.
 # The bar stays solid here: Appearance > Top Bar > Background picks opaque,
 # glassy (see-through, blurred) or none.
 # Scrims stay below hyprland.lua's ignore_alpha so only the cards get blurred.
