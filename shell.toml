@@ -3,6 +3,8 @@
 # Generated from Omarchy's shell.toml.tpl with colors.toml resolved by hand
 # (keep in sync), then alphas lowered so the bar, menus, notifications and
 # popups are translucent. hyprland.lua adds the layer blur behind them.
+# The bar stays solid here: Appearance > Top Bar > Background picks opaque,
+# glassy (see-through, blurred) or none.
 # Scrims stay below hyprland.lua's ignore_alpha so only the cards get blurred.
 # Unlike *.lua, this file survives `omarchy theme install`.
 
@@ -13,7 +15,7 @@
 [bar]
 # Alpha companions (where present) range from 0 (invisible) to 1 (opaque).
 background       = "#000000"
-background-alpha = 0.55
+background-alpha = 1.0
 text             = "#e7e9ea"
 # Modules calling attention to themselves (recording, voxtype, alerts, updates)
 active           = "#8a8a8a"
